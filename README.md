@@ -26,7 +26,7 @@ The full presentation is in [`report/final_presentation.pdf`](report/final_prese
 **Requirements:** Python 3.11 or newer (tested with 3.13) and the packages in `requirements.txt`. All input data are included, so there is nothing else to download.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/taiwan-cleaner-air.git
+git clone https://github.com/psel-git/taiwan-cleaner-air.git
 cd taiwan-cleaner-air
 pip install -r requirements.txt
 
